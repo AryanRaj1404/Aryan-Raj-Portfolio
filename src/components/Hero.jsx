@@ -36,7 +36,7 @@ function Hero() {
               Contact Me
             </a>
             <a
-              href="/resume.pdf"
+              href="/Aryan_Raj_Resume.pdf" download
               className="rounded-full border border-white/15 px-6 py-3 font-medium text-white transition hover:bg-white/5"
             >
               Resume
